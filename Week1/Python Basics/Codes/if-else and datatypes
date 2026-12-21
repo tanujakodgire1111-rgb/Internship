@@ -1,0 +1,101 @@
+# Datatype
+# students details
+
+name = input("enter student name: ")
+age = int(input("enter age: "))
+percentage = float(input("enter percentage: "))
+print("name is: ", name)
+print("age is: ",age)
+print("percentage is: ",percentage)
+
+# type conversion
+
+no = input("enter no: ")
+no = int(no)
+no1 = float(no)
+print("no is: ", no)
+print("no is: ",type(no))
+print(no is : , no1)
+print("no1 is: ", type(no1))
+
+# simple interest
+
+prn_amt = float("enter principle amount: ")
+rate_interest = float("enter rate of interest: ")
+time = int(input("enter time: "))
+si = (prn_amt * rate_interest * time)+32
+print("simple interest is: ", si)
+
+# boolean values
+
+a = int(input("enter no: "))
+b = int(input("enter no1 : "))
+
+print("largest no is: ", a > b)
+print("equal nos: ", a == b)
+print("smaller nos: ", a < b)
+
+# if-else
+# even or odd
+
+num = int(input("Enter no to check even or odd: "))
+if num % 2 == 0:
+    print("Num is Even! ")
+else: 
+    print("Num is Odd! ")
+
+# positive, negative or zero
+
+no = int(input("enter no : "))
+if no > 0:
+    print("No is Positive! ")
+elif no < 0:
+    print("No is Negative! ")
+else:
+    print("No is Zero! ")
+
+# voting eligibility
+
+age = int(input("Enter the age: "))
+if age > 18:
+    print("You can Vote! ")
+else:
+    print("You cant Vote! ")
+
+# student grade calculator
+
+marks = int(input("Enter students marks: "))
+if marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+elif marks >= 60:
+    print("Grade C")
+elif marks >= 35:
+    print("Grade D")
+else:
+    print("Fail")
+
+# largest nos 
+
+a = int(input("enter a: "))
+b = int(input("enter b: "))
+c = int(input("enter c: "))
+
+if a > b and a > c:
+    print("A is largest")
+elif b > a and b > c:
+    print("B is largest")
+else:
+    print("C is largest")
+
+# authentication system
+
+username = "admin"
+password = "1234"
+user = input("enter username:")
+passw = input("enter ur password: ")
+if user == username and passw == password:
+    print("login successfully")
+else :
+    print("login credentials are not valid")
