@@ -25,5 +25,5 @@ lname = input("enter the last name: ")
 print("lname is: ",lname)
 name =  " ".join([fname,lname])
 print(" full name", name)
-print("after strip: " name.strip())
+print("after strip: ", name.strip())
 

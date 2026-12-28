@@ -15,13 +15,13 @@ no = int(no)
 no1 = float(no)
 print("no is: ", no)
 print("no is: ",type(no))
-print(no is : , no1)
+print("no is : ", no1)
 print("no1 is: ", type(no1))
 
 # simple interest
 
-prn_amt = float("enter principle amount: ")
-rate_interest = float("enter rate of interest: ")
+prn_amt = float(input("enter principle amount: "))
+rate_interest = float(input("enter rate of interest: "))
 time = int(input("enter time: "))
 si = (prn_amt * rate_interest * time)+32
 print("simple interest is: ", si)
